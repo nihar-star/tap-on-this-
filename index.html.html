@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #fde2e4, #fadadd);
+      color: #3a3a3a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .site {
+      background: #fff;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 18px;
+      padding: 50px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      margin: 0;
+      color: #c9184a;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #666;
+    }
+
+    section {
+      margin-bottom: 35px;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      color: #9d0208;
+      margin-bottom: 15px;
+    }
+
+    .gujarati {
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    .question {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .question h2 {
+      font-size: 30px;
+      color: #c9184a;
+    }
+
+    .buttons {
+      margin-top: 25px;
+      position: relative;
+      height: 80px;
+    }
+
+    button {
+      padding: 14px 32px;
+      border-radius: 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    #yesBtn {
+      background: #c9184a;
+      color: white;
+    }
+
+    #yesBtn:hover {
+      background: #a4133c;
+    }
+
+    #noBtn {
+      background: #eee;
+      color: #444;
+      position: absolute;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 15px;
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="site">
+
+    <header>
+      <h1>For You ❤️</h1>
+      <p>A quiet confession, written with care</p>
+    </header>
+
+    <section>
+      <h2>From My Heart</h2>
+      <p>
+        Some feelings don’t ask for permission.  
+        They just grow—softly, deeply, honestly.
+      </p>
+    </section>
+
+    <section>
+      <h2>થોડું દિલથી...</h2>
+      <p class="gujarati">
+        Nanu Thakkar,<br><br>
+
+        તું મારી જિંદગીમાં કોઈ અવાજ વગર આવી,<br>
+        પણ આવ્યા પછી બધું વધુ અર્થસભર લાગી ગયું.<br><br>
+
+        તારા શબ્દોમાં શાંતિ છે,<br>
+        અને તારી ખામોશીમાં પણ સમજણ છે.<br><br>
+
+        તારા સાથે હોવું એટલે<br>
+        કંઈ ખાસ કરવું નહીં,<br>
+        બસ પોતે પોતે રહી શકવું.<br><br>
+
+        હું ભવિષ્યના મોટા વચનો નથી કરતો,<br>
+        પણ આજના દિલની એક વાત ચોક્કસ કહું છું —<br>
+        તું ગમે છે… બહુ ગમે છે.
+      </p>
+    </section>
+
+    <section class="question">
+      <h2>Will you be my Valentine? 💌</h2>
+
+      <div class="buttons">
+        <button id="yesBtn" onclick="yesClicked()">Yes ❤️</button>
+        <button id="noBtn" onmouseover="moveButton()">No 🙈</button>
+      </div>
+    </section>
+
+    <footer>
+      With sincerity,<br>
+      — Nihar Thakkar 🌹
+    </footer>
+
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          height:100vh;
+          background:#fde2e4;
+          font-family:'Playfair Display', serif;
+          text-align:center;
+          padding:40px;">
+          <h1 style="color:#c9184a; font-size:38px;">
+            Thank you ❤️<br><br>
+            This smile was worth every word.<br>
+            Happy Valentine’s Day 🌹
+          </h1>
+        </div>
+      `;
+    }
+
+    function moveButton() {
+      const btn = document.getElementById("noBtn");
+      const x = Math.random() * (window.innerWidth - 120);
+      const y = Math.random() * (window.innerHeight - 60);
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
